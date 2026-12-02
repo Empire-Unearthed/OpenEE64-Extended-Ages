@@ -1,2 +1,1 @@
-tech_epoch_mesolithic = Epoch Mesolithic
-tech_epoch_iron = Epoch Iron
+tech_epoch_neolithic = Epoch Neolithic
